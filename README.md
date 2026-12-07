@@ -49,13 +49,13 @@ Page 2: 15-Day Sales Forecast
 
 📷 Dashboard Preview
 
-Sales Dashboard
+1. Sales Dashboard
 
-"Sales Dashboard" (Screenshots/sales_dashboard.png)
+![Sales Dashboard](Dashboard/PowerBI-Super-Store-Sales-Forecast/Screenshots/sales_dashboard.png)
 
-Sales Forecast
+2. Sales Forecast
 
-"Sales Forecast" (Screenshots/sales_forecast.png)
+![Sales Forecast](Dashboard/PowerBI-Super-Store-Sales-Forecast/Screenshots/sales_forecast.png)
 
 📁 Project Structure
 
